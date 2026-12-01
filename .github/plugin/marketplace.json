@@ -23,7 +23,7 @@
 			"source": {
 				"source": "github",
 				"repo": "spencerbeggs/tsdoctor",
-				"sha": "5da729fc967b8c69329002038607ade3984df81f",
+				"sha": "2216589e6db2e40a25823f8761ef29acce923d3c",
 				"path": "plugin/builds/copilot"
 			}
 		},
