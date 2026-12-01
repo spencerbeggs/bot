@@ -48,7 +48,7 @@
 			"name": "api-docs",
 			"source": {
 				"path": "plugin/builds/claude",
-				"sha": "4b11499a128f37d1fb03d67fdde72db243777e03",
+				"sha": "5da729fc967b8c69329002038607ade3984df81f",
 				"source": "git-subdir",
 				"url": "https://github.com/spencerbeggs/rspress-plugin-api-extractor.git"
 			}
