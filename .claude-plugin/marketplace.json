@@ -21,7 +21,7 @@
 			"name": "vitest-agent",
 			"source": {
 				"path": "plugin/builds/claude",
-				"sha": "8b60b509e0a080a021cbcb35cd47aa141ca9d618",
+				"sha": "c7a3d6977ac17d2f12849a81e3c1a1fee2de064c",
 				"source": "git-subdir",
 				"url": "https://github.com/spencerbeggs/vitest-agent.git"
 			}
