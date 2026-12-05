@@ -41,7 +41,7 @@
 			"source": {
 				"source": "github",
 				"repo": "spencerbeggs/effected",
-				"sha": "e207d03f70b74aaec4971e284728af66877e841b",
+				"sha": "44979cba3f7f1ee3b0c5a18d264fb646e0716075",
 				"path": "plugin/builds/copilot"
 			}
 		},
