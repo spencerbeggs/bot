@@ -30,7 +30,7 @@
 			"name": "effected",
 			"source": {
 				"path": "plugin/builds/claude",
-				"sha": "44e1f6a0cc175ad51341cb31b52d3ec03f4b9857",
+				"sha": "46f4d8ebfd0baa57d5557de6d785417d4284b6fb",
 				"source": "git-subdir",
 				"url": "https://github.com/spencerbeggs/effected.git"
 			}
