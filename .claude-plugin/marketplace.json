@@ -57,7 +57,7 @@
 			"name": "pluginfinity",
 			"source": {
 				"path": "plugins/pluginfinity/builds/claude",
-				"sha": "4ab36e3415e9840f65264709fc4d09ea5c874a06",
+				"sha": "ca47e315f29486077fdca958ec7a614e9adb47e6",
 				"source": "git-subdir",
 				"url": "https://github.com/spencerbeggs/pluginfinity.git"
 			}
