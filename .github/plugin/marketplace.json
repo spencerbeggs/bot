@@ -112,7 +112,7 @@
 				"source": "github",
 				"repo": "spencerbeggs/vitest-agent",
 				"path": "plugin/builds/copilot",
-				"sha": "9db74b8fa72303fc282838374780f299509b9d64"
+				"sha": "dd8032e2254f9e2f46cbccf98028ec22e5760402"
 			}
 		}
 	]
