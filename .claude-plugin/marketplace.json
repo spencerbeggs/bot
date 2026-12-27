@@ -39,7 +39,7 @@
 			"name": "okfit",
 			"source": {
 				"path": "plugin/builds/claude",
-				"sha": "3c52545f75cb23b87f470754b451c18d0275bf35",
+				"sha": "500ae72cba40dab4f3c7ec343c038e9ee825382a",
 				"source": "git-subdir",
 				"url": "https://github.com/spencerbeggs/okfit.git"
 			}
